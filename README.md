@@ -1,0 +1,1 @@
+# https-github.com-nt-sn05-homework-python-for-loop
